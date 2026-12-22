@@ -1,0 +1,1021 @@
+{
+  "updated": "2026-12-23",
+  "note": "Incubators on this list run the DST NIDHI Seed Support Programme (official list as on 31 Jul 2025). Each can give eligible startups seed support of up to ₹1 crore along with incubation. Check each incubator's own site for who they take and when they open applications.",
+  "sources": [
+    {
+      "name": "DST: incubators implementing NIDHI-SSP (as on 31.07.2025)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf"
+    },
+    {
+      "name": "Atal Innovation Mission: Atal Incubation Centres",
+      "url": "https://aim.gov.in/selected-atal.php"
+    }
+  ],
+  "partners": [],
+  "incubators": [
+    {
+      "id": "i-create-international-centre-for-entrepreneurship",
+      "name": "i-Create (International Centre for Entrepreneurship and Technology)",
+      "host": "Gujarat Foundation for Entrepreneurial Excellence",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "type": "Foundation",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://icreate.org.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "cultiv8-ciet-tbi",
+      "name": "Cultiv8 (CIET-TBI)",
+      "host": "Coimbatore Institute of Engineering & Technology (CIET)",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.thecultiv8.com",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "venture-studio",
+      "name": "Venture Studio",
+      "host": "Ahmedabad University Support Foundation",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.venturestudio.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "ciie-co",
+      "name": "CIIE.CO",
+      "host": "IIM Ahmedabad",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://ciie.co/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "amrita-technology-business-incubator",
+      "name": "Amrita Technology Business Incubator",
+      "host": "Amrita Vishwa Vidyapeetham",
+      "city": "Kollam",
+      "state": "Kerala",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.amritatbi.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "leaf-incubator",
+      "name": "LEAF Incubator",
+      "host": "GLS University",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.glsleaf.in",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "smvdu-tbic",
+      "name": "SMVDU TBIC",
+      "host": "Shri Mata Vaishno Devi University",
+      "city": "Jammu",
+      "state": "Jammu & Kashmir",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://smvdutbic.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "venture-center",
+      "name": "Venture Center",
+      "host": "Entrepreneurship Development Center (EDC)",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "type": "Foundation",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.venturecenter.co.in",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "fitt",
+      "name": "FITT",
+      "host": "IIT Delhi",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://fitt-iitd.in",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "social-alpha-fise",
+      "name": "Social Alpha (FISE)",
+      "host": "Tata Trusts",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Foundation",
+      "focus": [
+        "Social impact & NGO"
+      ],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.socialalpha.org/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "timed-sctimst-tbi",
+      "name": "TIMed (SCTIMST-TBI)",
+      "host": "Sree Chitra Tirunal Institute for Medical Sciences & Technology",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "type": "Government",
+      "focus": [
+        "Biotech & Health"
+      ],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.timed.org.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "deshpande-startups",
+      "name": "Deshpande Startups",
+      "host": "Deshpande Foundation (FSSI)",
+      "city": "Hubballi",
+      "state": "Karnataka",
+      "type": "Foundation",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.deshpandestartups.org",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "tides-incubation-centre",
+      "name": "TIDES Incubation Centre",
+      "host": "IIT Roorkee",
+      "city": "Roorkee",
+      "state": "Uttarakhand",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "http://tides.iitr.ac.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "iim-calcutta-innovation-park-iimcip",
+      "name": "IIM Calcutta Innovation Park (IIMCIP)",
+      "host": "IIM Calcutta",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.iimcip.org",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "zone-startups-india-bil-ryerson-tsif",
+      "name": "Zone Startups India (BIL-Ryerson TSIF)",
+      "host": "BIL-Ryerson Technology Startups Incubator Foundation",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "type": "Private",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "http://www.brtsif.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "siic-iit-kanpur",
+      "name": "SIIC IIT Kanpur",
+      "host": "SIDBI & IIT Kanpur",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://siicincubator.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "siddharth-international-incubation-centre",
+      "name": "Siddharth International Incubation Centre",
+      "host": "Society for Siddharth International Incubation Centre",
+      "city": "Chittoor district",
+      "state": "Andhra Pradesh",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "http://siic.sietk.org/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "sine",
+      "name": "SINE",
+      "host": "IIT Bombay",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.sineiitb.org/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "nsrcel",
+      "name": "NSRCEL",
+      "host": "IIM Bangalore",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.nsrcel.org",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "dlabs",
+      "name": "DLabs",
+      "host": "Indian School of Business",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.isbdlabs.org",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "derbi-foundation",
+      "name": "DERBI Foundation",
+      "host": "Dayananda Sagar Institutions",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://derbifoundation.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "indigram-labs-foundation",
+      "name": "Indigram Labs Foundation",
+      "host": "Indigram Labs",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "type": "Private",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://indigramlabs.org/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "sp-tbi-sardar-patel-technology-business-incubator",
+      "name": "SP-TBI (Sardar Patel Technology Business Incubator)",
+      "host": "Sardar Patel Institute of Technology",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.sptbi.com",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "madeit-innovation-foundation",
+      "name": "MaDeIT Innovation Foundation",
+      "host": "IIITDM Kancheepuram",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "http://www.madeit.iiitdm.ac.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "iimk-live",
+      "name": "IIMK LIVE",
+      "host": "IIM Kozhikode",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.iimklive.org",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "iit-mandi-catalyst",
+      "name": "IIT Mandi Catalyst",
+      "host": "IIT Mandi",
+      "city": "Mandi",
+      "state": "Himachal Pradesh",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.iitmandicatalyst.in",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "startup-oasis-ciie-regional-innovation-foundation",
+      "name": "Startup Oasis (CIIE Regional Innovation Foundation)",
+      "host": "CIIE Regional Innovation Foundation (CRIF)",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "type": "Foundation",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.startupoasis.in",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "jain-university-incubation-centre",
+      "name": "Jain University Incubation Centre",
+      "host": "Jain University",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.juincubator.com",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "science-and-technology-park-pune",
+      "name": "Science and Technology Park, Pune",
+      "host": "Savitribai Phule Pune University",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://scitechpark.org.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "icrisat-agri-business-incubator",
+      "name": "ICRISAT Agri-Business Incubator",
+      "host": "ICRISAT",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "type": "Government",
+      "focus": [
+        "Agriculture & Food"
+      ],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.icrisat.org/tag/agri-businessincubator/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "iit-gandhinagar-innovation-entrepreneurship-centre",
+      "name": "IIT Gandhinagar Innovation & Entrepreneurship Centre",
+      "host": "IIT Gandhinagar",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://iieciitgn.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "kle-tech-ctie",
+      "name": "KLE Tech CTIE",
+      "host": "KLE Technological University",
+      "city": "Hubballi",
+      "state": "Karnataka",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "http://www.klectie.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "chandigarh-university-tbi-cutbi",
+      "name": "Chandigarh University TBI (CUTBI)",
+      "host": "Chandigarh University",
+      "city": "Mohali",
+      "state": "Punjab",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://cutbi.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "coimbatore-innovation-business-incubator-forge",
+      "name": "Coimbatore Innovation Business Incubator (Forge)",
+      "host": "Coimbatore Innovation Business Incubator (CIBI)",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "type": "Private",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.forgeforward.in",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "ciba-centre-for-incubation-and-business-accelerati",
+      "name": "CIBA (Centre for Incubation and Business Acceleration)",
+      "host": "Agnel Technical Education Complex",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "http://www.ciba.org.in/mumbai",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "riidl",
+      "name": "riidl",
+      "host": "Somaiya Vidyavihar University",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.riidl.org/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "vit-technology-business-incubator-vittbi",
+      "name": "VIT Technology Business Incubator (VITTBI)",
+      "host": "Vellore Institute of Technology",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.vittbi.com",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "srix-sr-foundation",
+      "name": "SRiX (SR Foundation)",
+      "host": "SR Foundation",
+      "city": "",
+      "state": "Telangana",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.srix.in",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "iim-udaipur-incubation-center",
+      "name": "IIM Udaipur Incubation Center",
+      "host": "IIM Udaipur",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://iimuic.org/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "aic-ccmb",
+      "name": "AIC-CCMB",
+      "host": "Centre for Cellular and Molecular Biology",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "type": "Government",
+      "focus": [
+        "Biotech & Health"
+      ],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://aic.ccmb.res.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "c-camp",
+      "name": "C-CAMP",
+      "host": "Centre for Cellular and Molecular Platforms",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Government",
+      "focus": [
+        "Biotech & Health"
+      ],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.ccamp.res.in",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "gusec",
+      "name": "GUSEC",
+      "host": "Gujarat University",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://gusec.edu.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "iiit-delhi-incubation-center",
+      "name": "IIIT Delhi Incubation Center",
+      "host": "IIIT Delhi",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://iiitdic.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "bhau-institute-coep",
+      "name": "Bhau Institute (COEP)",
+      "host": "COEP Technological University",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://bhau.org/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "pdeu-innovation-and-incubation-centre",
+      "name": "PDEU Innovation and Incubation Centre",
+      "host": "Pandit Deendayal Energy University",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "http://www.iic.pdpu.ac.in",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "fiire",
+      "name": "FiiRE",
+      "host": "Forum for Innovation Incubation Research and Entrepreneurship",
+      "city": "Margao",
+      "state": "Goa",
+      "type": "Foundation",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.fiire.org.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "mutbi-manipal-universal-tbi",
+      "name": "MUTBI (Manipal Universal TBI)",
+      "host": "Manipal Academy of Higher Education",
+      "city": "Manipal",
+      "state": "Karnataka",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.mutbimanipal.org",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "kiit-tbi",
+      "name": "KIIT Incubator",
+      "host": "KIIT University",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://kiit.ac.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "technopark-tbi-kerala-startup-mission",
+      "name": "Technopark TBI (Kerala Startup Mission)",
+      "host": "Kerala Startup Mission",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "type": "Government",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://startupmission.kerala.gov.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "pieds",
+      "name": "PIEDS",
+      "host": "BITS Pilani",
+      "city": "Pilani",
+      "state": "Rajasthan",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.piedsociety.org/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "aic-rntu-foundation",
+      "name": "AIC-RNTU Foundation",
+      "host": "Rabindranath Tagore University",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.aicrntu.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "vjti-tbi",
+      "name": "VJTI TBI",
+      "host": "Veermata Jijabai Technological Institute",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://vjti.ac.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "chitkara-innovation-incubator-foundation",
+      "name": "Chitkara Innovation Incubator Foundation",
+      "host": "Chitkara University",
+      "city": "",
+      "state": "Punjab",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://onlinechitkarau.com/ciif/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "bangalore-bioinnovation-centre",
+      "name": "Bangalore Bioinnovation Centre",
+      "host": "Bangalore Bio-innovation Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Government",
+      "focus": [
+        "Biotech & Health"
+      ],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://bioinnovationcentre.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "ikp-eden",
+      "name": "IKP EDEN",
+      "host": "IKP EDEN",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Foundation",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://ikpeden.com",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "iim-lucknow-enterprise-incubation-centre",
+      "name": "IIM Lucknow Enterprise Incubation Centre",
+      "host": "IIM Lucknow",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.iimlincubator.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "fsid",
+      "name": "FSID",
+      "host": "Foundation for Science, Innovation and Development, IISc",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://sid.iisc.ac.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "i-hub-gujarat",
+      "name": "i-Hub Gujarat",
+      "host": "Gujarat Student Startup and Innovation Hub",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "type": "Government",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "http://ihubgujarat.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "ghr-tbi-foundation",
+      "name": "GHR TBI Foundation",
+      "host": "G H Raisoni Group",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.ghrtbi.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "savli-technology-and-business-incubator",
+      "name": "Savli Technology and Business Incubator",
+      "host": "Savli Technology and Business Incubator",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "type": "Government",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://stbi.gujarat.gov.in/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "amity-technology-incubator",
+      "name": "Amity Technology Incubator",
+      "host": "Amity University",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.amity.edu/aii/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "aic-au-incubation-foundation",
+      "name": "AIC-AU Incubation Foundation",
+      "host": "Anna University",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.annaincubator.org/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "vishnu-foundation-tbi",
+      "name": "Vishnu Foundation TBI",
+      "host": "Vishnu Foundation Technology Business Incubator",
+      "city": "Bhimavaram",
+      "state": "Andhra Pradesh",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.vishva.co/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "aghub-foundation",
+      "name": "AgHub Foundation",
+      "host": "AgHub Foundation",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "type": "Academic",
+      "focus": [
+        "Agriculture & Food"
+      ],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://aghub.co/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "aic-nifttea-incubation-centre",
+      "name": "AIC NIFTTEA Incubation Centre",
+      "host": "AIC NIFTTEA Incubation Centre",
+      "city": "Tiruppur",
+      "state": "Tamil Nadu",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://www.aicnifttea.org",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "acic-vgu-foundation",
+      "name": "ACIC-VGU Foundation",
+      "host": "Vivekananda Global University",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "type": "Academic",
+      "focus": [],
+      "programs": [
+        "NIDHI Seed Support"
+      ],
+      "website": "https://acicvgu.com/",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s312b1e42dc0746f22cf361267de07073f/uploads/2025/09/202509091202474316.pdf",
+      "lastVerified": "2026-12-23"
+    }
+  ]
+}
