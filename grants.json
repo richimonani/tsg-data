@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Every entry is checked against its official source before publishing. Expired calls are removed automatically.",
   "grants": [
     {
@@ -9,15 +9,30 @@
       "type": "Grant",
       "level": "Central",
       "state": "All India",
-      "sectors": ["Defence & Aerospace", "Deeptech & Hardware", "AI & Software"],
-      "stages": ["Prototype", "Early revenue"],
-      "who": ["Startups", "MSMEs", "Individual innovators"],
+      "sectors": [
+        "Defence & Aerospace",
+        "Deeptech & Hardware",
+        "AI & Software"
+      ],
+      "stages": [
+        "Prototype",
+        "Early revenue"
+      ],
+      "who": [
+        "Startups",
+        "MSMEs",
+        "Individual innovators"
+      ],
       "amountText": "Grants up to ₹1.5 crore (SPARK)",
       "amountMax": 15000000,
       "deadline": "2026-12-31",
       "summary": "Propose your own technology with a defence or aerospace use. Shortlisted applicants pitch to defence stakeholders and the iDEX jury.",
       "eligibility": "Indian startups, MSMEs and individual innovators with a technology that has a defence or aerospace application.",
-      "steps": ["Register on the iDEX portal", "Choose the Open Challenge", "Submit your proposal before 31 Dec 2026, 11:59 PM"],
+      "steps": [
+        "Register on the iDEX portal",
+        "Choose the Open Challenge",
+        "Submit your proposal before 31 Dec 2026, 11:59 PM"
+      ],
       "applyUrl": "https://idex.gov.in/challenges",
       "sourceUrl": "https://x.com/India_iDEX/status/2122232716565635210",
       "lastVerified": "2026-12-23"
@@ -29,15 +44,25 @@
       "type": "Fellowship + grant",
       "level": "Private",
       "state": "Karnataka, Uttar Pradesh, Odisha, North-East",
-      "sectors": ["Social impact & NGO"],
-      "stages": ["Idea"],
-      "who": ["Individuals"],
+      "sectors": [
+        "Social impact & NGO"
+      ],
+      "stages": [
+        "Idea"
+      ],
+      "who": [
+        "Individuals"
+      ],
       "amountText": "8-month honorarium, then a 2-year grant (amount not published)",
       "amountMax": 0,
       "deadline": "2026-12-31",
       "summary": "Support for development professionals to found and lead a new grassroots civil society organisation in Bengaluru, Eastern UP, Odisha or the North-East.",
       "eligibility": "Under 40, graduate, 3+ years of full-time development-sector work, no registered organisation yet, willing to relocate to one of the geographies.",
-      "steps": ["Check eligibility on the programme site", "Fill the application form that opens after the check", "Submit by 31 Dec 2026"],
+      "steps": [
+        "Check eligibility on the programme site",
+        "Fill the application form that opens after the check",
+        "Submit by 31 Dec 2026"
+      ],
       "applyUrl": "https://social-startup-programme.azimpremjifoundation.org/eligibility",
       "sourceUrl": "https://social-startup-programme.azimpremjifoundation.org/",
       "lastVerified": "2026-12-23"
@@ -49,15 +74,30 @@
       "type": "Grant",
       "level": "State",
       "state": "Karnataka",
-      "sectors": ["All sectors"],
-      "stages": ["Idea", "Prototype", "Early revenue", "Growth"],
-      "who": ["Startups", "SC/ST founders"],
+      "sectors": [
+        "All sectors"
+      ],
+      "stages": [
+        "Idea",
+        "Prototype",
+        "Early revenue",
+        "Growth"
+      ],
+      "who": [
+        "Startups",
+        "SC/ST founders"
+      ],
       "amountText": "One-time grant up to ₹50 lakh, paid in milestones",
       "amountMax": 5000000,
       "deadline": "2027-01-04",
       "summary": "Grant-in-aid for innovative startups promoted by SC/ST entrepreneurs, for prototype, validation, market development and scale-up.",
       "eligibility": "Registered in Karnataka; SC/ST director or partner holding at least 55% equity; within 10 years of incorporation; turnover up to ₹200 crore; no ELEVATE grant in the last 3 years.",
-      "steps": ["Register on the ELEVATE portal", "Select ELEVATE Unnati", "Upload documents and one pitch deck", "Submit by 4 Jan 2027, 5:00 PM IST"],
+      "steps": [
+        "Register on the ELEVATE portal",
+        "Select ELEVATE Unnati",
+        "Upload documents and one pitch deck",
+        "Submit by 4 Jan 2027, 5:00 PM IST"
+      ],
       "applyUrl": "https://elevate.startupkarnataka.in/",
       "sourceUrl": "https://elevate.startupkarnataka.in/",
       "lastVerified": "2026-12-23"
@@ -69,15 +109,26 @@
       "type": "Grant",
       "level": "Central",
       "state": "All India",
-      "sectors": ["Agriculture & Food"],
-      "stages": ["Prototype", "Early revenue"],
-      "who": ["Startups"],
+      "sectors": [
+        "Agriculture & Food"
+      ],
+      "stages": [
+        "Prototype",
+        "Early revenue"
+      ],
+      "who": [
+        "Startups"
+      ],
       "amountText": "Grant-in-aid up to ₹25 lakh",
       "amountMax": 2500000,
       "deadline": "2027-01-16",
       "summary": "Incubation and seed grant for animal-science and allied agri startups under RKVY-RAFTAAR.",
       "eligibility": "Agri and allied startups in animal science and related areas. See the incubator's call for full conditions.",
-      "steps": ["Open the IVRI incubator page", "Apply online to SAMRIDDHI (9th cohort)", "Submit by 16 Jan 2027"],
+      "steps": [
+        "Open the IVRI incubator page",
+        "Apply online to SAMRIDDHI (9th cohort)",
+        "Submit by 16 Jan 2027"
+      ],
       "applyUrl": "https://ivri.nic.in/Rabi/Default2.aspx",
       "sourceUrl": "https://ivri.nic.in/Rabi/Default2.aspx",
       "lastVerified": "2026-12-23"
@@ -89,15 +140,27 @@
       "type": "Grant",
       "level": "Central",
       "state": "All India",
-      "sectors": ["Agriculture & Food"],
-      "stages": ["Idea"],
-      "who": ["Individuals", "Students", "Startups"],
+      "sectors": [
+        "Agriculture & Food"
+      ],
+      "stages": [
+        "Idea"
+      ],
+      "who": [
+        "Individuals",
+        "Students",
+        "Startups"
+      ],
       "amountText": "Grant-in-aid up to ₹5 lakh",
       "amountMax": 500000,
       "deadline": "2027-01-16",
       "summary": "Orientation programme for early agri-entrepreneurs in animal science and allied sectors, with a pre-seed grant.",
       "eligibility": "Students, youth, farmers, women and others building a venture in animal science and allied fields.",
-      "steps": ["Open the IVRI incubator page", "Apply online to NAVODAYA (9th cohort)", "Submit by 16 Jan 2027"],
+      "steps": [
+        "Open the IVRI incubator page",
+        "Apply online to NAVODAYA (9th cohort)",
+        "Submit by 16 Jan 2027"
+      ],
       "applyUrl": "https://ivri.nic.in/Rabi/Default2.aspx",
       "sourceUrl": "https://ivri.nic.in/Rabi/Default2.aspx",
       "lastVerified": "2026-12-23"
@@ -109,15 +172,31 @@
       "type": "Grant / soft loan",
       "level": "Central",
       "state": "All India",
-      "sectors": ["Biotech & Health", "Agriculture & Food", "Climate & Energy"],
-      "stages": ["Prototype", "Early revenue", "Growth"],
-      "who": ["Startups", "MSMEs", "Academia"],
+      "sectors": [
+        "Biotech & Health",
+        "Agriculture & Food",
+        "Climate & Energy"
+      ],
+      "stages": [
+        "Prototype",
+        "Early revenue",
+        "Growth"
+      ],
+      "who": [
+        "Startups",
+        "MSMEs",
+        "Academia"
+      ],
       "amountText": "Funding as per each scheme's guidelines (see the call)",
       "amountMax": 0,
       "deadline": "2027-01-31",
       "summary": "Funding for developing, validating and pre-commercialising biotech products: SBIRI and BIPP for companies, PACE for academia with an industry partner.",
       "eligibility": "Biotech companies, LLPs and startups (SBIRI, BIPP); academic researchers (PACE). Check each call page.",
-      "steps": ["Open BIRAC's Call for Proposals page", "Pick SBIRI, BIPP or PACE", "Register and submit by 31 Jan 2027, 5:30 PM"],
+      "steps": [
+        "Open BIRAC's Call for Proposals page",
+        "Pick SBIRI, BIPP or PACE",
+        "Register and submit by 31 Jan 2027, 5:30 PM"
+      ],
       "applyUrl": "https://birac.nic.in/cfp.php",
       "sourceUrl": "https://birac.nic.in/cfp.php",
       "lastVerified": "2026-12-23"
@@ -129,15 +208,28 @@
       "type": "Grant",
       "level": "State",
       "state": "Kerala",
-      "sectors": ["All sectors"],
-      "stages": ["Idea", "Prototype"],
-      "who": ["Individuals", "Students", "Startups"],
+      "sectors": [
+        "All sectors"
+      ],
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "who": [
+        "Individuals",
+        "Students",
+        "Startups"
+      ],
       "amountText": "Up to ₹3 lakh",
       "amountMax": 300000,
       "deadline": "Rolling",
       "summary": "Early grant to take an idea from design or proof of concept to a minimum viable prototype. You can apply before incorporating.",
       "eligibility": "Innovators and startups; a KSUM unique ID is needed (for the Idea Grant, at disbursal). No service projects or asset creation.",
-      "steps": ["Create a profile on the KSUM grants portal", "Apply to the Idea Grant", "Pitch to the expert committee"],
+      "steps": [
+        "Create a profile on the KSUM grants portal",
+        "Apply to the Idea Grant",
+        "Pitch to the expert committee"
+      ],
       "applyUrl": "https://grants.startupmission.in/",
       "sourceUrl": "https://grants.startupmission.in/img/guidelines.pdf",
       "lastVerified": "2026-12-23"
@@ -149,15 +241,30 @@
       "type": "Grant",
       "level": "Central",
       "state": "All India",
-      "sectors": ["Deeptech & Hardware", "Biotech & Health", "Climate & Energy", "Agriculture & Food"],
-      "stages": ["Idea", "Prototype"],
-      "who": ["Individuals", "Startups"],
+      "sectors": [
+        "Deeptech & Hardware",
+        "Biotech & Health",
+        "Climate & Energy",
+        "Agriculture & Food"
+      ],
+      "stages": [
+        "Idea",
+        "Prototype"
+      ],
+      "who": [
+        "Individuals",
+        "Startups"
+      ],
       "amountText": "Up to ₹20 lakh (₹40 lakh at advanced centres)",
       "amountMax": 4000000,
       "deadline": "Rolling",
       "summary": "Grant to turn an idea into a working prototype, through DST-approved PRAYAS centres at incubators. Pure software and service projects are usually not supported.",
       "eligibility": "Individual innovators, or DPIIT startups up to 5 years old with turnover up to ₹1 crore.",
-      "steps": ["Find a PRAYAS centre near you", "Apply in that centre's open call", "Pitch to its selection committee"],
+      "steps": [
+        "Find a PRAYAS centre near you",
+        "Apply in that centre's open call",
+        "Pitch to its selection committee"
+      ],
       "applyUrl": "https://nidhi-prayas.org/",
       "sourceUrl": "https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf",
       "lastVerified": "2026-12-23"
@@ -169,15 +276,26 @@
       "type": "Seed funding",
       "level": "Central",
       "state": "All India",
-      "sectors": ["All sectors"],
-      "stages": ["Prototype", "Early revenue"],
-      "who": ["Startups"],
+      "sectors": [
+        "All sectors"
+      ],
+      "stages": [
+        "Prototype",
+        "Early revenue"
+      ],
+      "who": [
+        "Startups"
+      ],
       "amountText": "Up to ₹1 crore per startup",
       "amountMax": 10000000,
       "deadline": "Rolling",
       "summary": "Seed support delivered through DST-backed technology business incubators.",
       "eligibility": "DPIIT-recognised, incubated at the TBI for 3+ months, at least 51% Indian promoter shareholding.",
-      "steps": ["Get incubated at a NIDHI TBI", "Apply to the incubator's seed fund", "Pitch to its investment committee"],
+      "steps": [
+        "Get incubated at a NIDHI TBI",
+        "Apply to the incubator's seed fund",
+        "Pitch to its investment committee"
+      ],
       "applyUrl": "https://nidhi.dst.gov.in/nidhissp/",
       "sourceUrl": "https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf",
       "lastVerified": "2026-12-23"
@@ -189,15 +307,28 @@
       "type": "Grant / investment",
       "level": "Central",
       "state": "All India",
-      "sectors": ["AI & Software", "Deeptech & Hardware"],
-      "stages": ["Prototype", "Early revenue", "Growth"],
-      "who": ["Startups"],
+      "sectors": [
+        "AI & Software",
+        "Deeptech & Hardware"
+      ],
+      "stages": [
+        "Prototype",
+        "Early revenue",
+        "Growth"
+      ],
+      "who": [
+        "Startups"
+      ],
       "amountText": "₹10 lakh to ₹1 crore, depending on the track",
       "amountMax": 10000000,
       "deadline": "Rolling",
       "summary": "Support for tech startups in Tier-II and Tier-III cities, through MeitY-appointed implementing agencies that run their own calls.",
       "eligibility": "DPIIT-registered tech startups registered on MeitY Startup Hub, at least 51% Indian promoter shareholding.",
-      "steps": ["Register on MeitY Startup Hub", "Check the list of GENESIS implementing agencies", "Apply in an agency's open call"],
+      "steps": [
+        "Register on MeitY Startup Hub",
+        "Check the list of GENESIS implementing agencies",
+        "Apply in an agency's open call"
+      ],
       "applyUrl": "https://msh.meity.gov.in/schemes/genesis",
       "sourceUrl": "https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf",
       "lastVerified": "2026-12-23"
@@ -209,15 +340,26 @@
       "type": "Investment (equity)",
       "level": "Central",
       "state": "All India",
-      "sectors": ["AI & Software"],
-      "stages": ["Early revenue", "Growth"],
-      "who": ["Startups"],
+      "sectors": [
+        "AI & Software"
+      ],
+      "stages": [
+        "Early revenue",
+        "Growth"
+      ],
+      "who": [
+        "Startups"
+      ],
       "amountText": "Up to ₹40 lakh, matched by the accelerator or investor",
       "amountMax": 4000000,
       "deadline": "Rolling",
       "summary": "Investment for IT startups selected into a SAMRIDH accelerator's cohort.",
       "eligibility": "IT and software product startups selected by an empanelled accelerator.",
-      "steps": ["Pick an empanelled SAMRIDH accelerator", "Apply when it opens a cohort", "Get selected for investment"],
+      "steps": [
+        "Pick an empanelled SAMRIDH accelerator",
+        "Apply when it opens a cohort",
+        "Get selected for investment"
+      ],
       "applyUrl": "https://msh.meity.gov.in/schemes/samridh",
       "sourceUrl": "https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf",
       "lastVerified": "2026-12-23"
@@ -229,15 +371,26 @@
       "type": "Loan guarantee",
       "level": "Central",
       "state": "All India",
-      "sectors": ["All sectors"],
-      "stages": ["Early revenue", "Growth"],
-      "who": ["Startups"],
+      "sectors": [
+        "All sectors"
+      ],
+      "stages": [
+        "Early revenue",
+        "Growth"
+      ],
+      "who": [
+        "Startups"
+      ],
       "amountText": "Collateral-free loans with guarantee up to ₹20 crore per startup",
       "amountMax": 200000000,
       "deadline": "Rolling",
       "summary": "Government guarantee that lets banks, NBFCs and venture-debt funds lend to startups without collateral.",
       "eligibility": "DPIIT-recognised startup, not in default or an NPA, eligibility certified by the lending institution.",
-      "steps": ["Approach a member bank, NBFC or venture-debt fund", "Ask for a loan under CGSS", "The lender applies for the guarantee"],
+      "steps": [
+        "Approach a member bank, NBFC or venture-debt fund",
+        "Ask for a loan under CGSS",
+        "The lender applies for the guarantee"
+      ],
       "applyUrl": "https://www.startupindia.gov.in/content/sih/en/credit-guarantee-scheme-for-startups.html",
       "sourceUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2127843",
       "lastVerified": "2026-12-23"
@@ -249,15 +402,27 @@
       "type": "Loan guarantee",
       "level": "Central",
       "state": "All India",
-      "sectors": ["All sectors"],
-      "stages": ["Early revenue", "Growth"],
-      "who": ["MSMEs", "Small businesses"],
+      "sectors": [
+        "All sectors"
+      ],
+      "stages": [
+        "Early revenue",
+        "Growth"
+      ],
+      "who": [
+        "MSMEs",
+        "Small businesses"
+      ],
       "amountText": "Guarantee on loans up to ₹10 crore",
       "amountMax": 100000000,
       "deadline": "Rolling",
       "summary": "Lets micro and small enterprises borrow from banks without collateral or third-party guarantee.",
       "eligibility": "Micro and small enterprises borrowing from an eligible lender.",
-      "steps": ["Get Udyam registration", "Apply for a business loan at a bank", "Ask for CGTMSE cover"],
+      "steps": [
+        "Get Udyam registration",
+        "Apply for a business loan at a bank",
+        "Ask for CGTMSE cover"
+      ],
       "applyUrl": "https://www.cgtmse.in/",
       "sourceUrl": "https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf",
       "lastVerified": "2026-12-23"
@@ -269,15 +434,29 @@
       "type": "Loan",
       "level": "Central",
       "state": "All India",
-      "sectors": ["All sectors", "Retail & Food business"],
-      "stages": ["Idea", "Early revenue", "Growth"],
-      "who": ["Small businesses", "Individuals"],
+      "sectors": [
+        "All sectors",
+        "Retail & Food business"
+      ],
+      "stages": [
+        "Idea",
+        "Early revenue",
+        "Growth"
+      ],
+      "who": [
+        "Small businesses",
+        "Individuals"
+      ],
       "amountText": "Collateral-free loans up to ₹10 lakh (₹20 lakh under Tarun Plus)",
       "amountMax": 2000000,
       "deadline": "Rolling",
       "summary": "Small business loans for non-corporate, non-farm micro enterprises, from shops to small manufacturers.",
       "eligibility": "Non-corporate, non-farm micro and small enterprises. Tarun Plus is for borrowers who repaid an earlier Tarun loan.",
-      "steps": ["Prepare a simple business plan", "Apply at a bank branch or on JanSamarth", "Bank appraises and sanctions"],
+      "steps": [
+        "Prepare a simple business plan",
+        "Apply at a bank branch or on JanSamarth",
+        "Bank appraises and sanctions"
+      ],
       "applyUrl": "https://www.jansamarth.in/",
       "sourceUrl": "https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf",
       "lastVerified": "2026-12-23"
@@ -289,15 +468,28 @@
       "type": "Loan",
       "level": "Central",
       "state": "All India",
-      "sectors": ["All sectors", "Retail & Food business", "Manufacturing"],
-      "stages": ["Idea"],
-      "who": ["Women founders", "SC/ST founders"],
+      "sectors": [
+        "All sectors",
+        "Retail & Food business",
+        "Manufacturing"
+      ],
+      "stages": [
+        "Idea"
+      ],
+      "who": [
+        "Women founders",
+        "SC/ST founders"
+      ],
       "amountText": "Bank loans from ₹10 lakh to ₹1 crore",
       "amountMax": 10000000,
       "deadline": "Rolling",
       "summary": "Composite loan (term loan and working capital) for a first-time (greenfield) enterprise in manufacturing, services, trading or agri-allied activities.",
       "eligibility": "SC/ST and/or women entrepreneurs above 18; for companies, at least 51% held by them.",
-      "steps": ["Apply on the Stand-Up Mitra portal or JanSamarth", "Or apply directly at a bank branch", "Bank appraises and sanctions"],
+      "steps": [
+        "Apply on the Stand-Up Mitra portal or JanSamarth",
+        "Or apply directly at a bank branch",
+        "Bank appraises and sanctions"
+      ],
       "applyUrl": "https://www.standupmitra.in/",
       "sourceUrl": "https://financialservices.gov.in/node/3468",
       "lastVerified": "2026-12-23"
@@ -309,15 +501,28 @@
       "type": "Subsidy",
       "level": "Central",
       "state": "All India",
-      "sectors": ["Manufacturing", "Retail & Food business", "All sectors"],
-      "stages": ["Idea"],
-      "who": ["Individuals", "Small businesses"],
+      "sectors": [
+        "Manufacturing",
+        "Retail & Food business",
+        "All sectors"
+      ],
+      "stages": [
+        "Idea"
+      ],
+      "who": [
+        "Individuals",
+        "Small businesses"
+      ],
       "amountText": "15–35% margin-money subsidy; projects up to ₹50 lakh (manufacturing) or ₹20 lakh (services)",
       "amountMax": 1750000,
       "deadline": "Rolling",
       "summary": "A bank loan plus a government subsidy for setting up a new micro enterprise. Higher subsidy for rural areas and special categories.",
       "eligibility": "Any individual above 18. 8th pass for projects above ₹10 lakh (manufacturing) or ₹5 lakh (services). One person per family.",
-      "steps": ["Apply on the PMEGP 2.0 portal", "Complete EDP training", "Bank sanctions the loan; subsidy goes to the loan account"],
+      "steps": [
+        "Apply on the PMEGP 2.0 portal",
+        "Complete EDP training",
+        "Bank sanctions the loan; subsidy goes to the loan account"
+      ],
       "applyUrl": "https://pmegp.msme.gov.in/",
       "sourceUrl": "https://www.myscheme.gov.in/schemes/pmegp",
       "lastVerified": "2026-12-23"
@@ -329,15 +534,28 @@
       "type": "Fee rebate",
       "level": "Central",
       "state": "All India",
-      "sectors": ["All sectors"],
-      "stages": ["Idea", "Prototype", "Early revenue", "Growth"],
-      "who": ["Startups"],
+      "sectors": [
+        "All sectors"
+      ],
+      "stages": [
+        "Idea",
+        "Prototype",
+        "Early revenue",
+        "Growth"
+      ],
+      "who": [
+        "Startups"
+      ],
       "amountText": "80% rebate on patent fees, 50% on trademark/design; facilitator fees paid by govt",
       "amountMax": 0,
       "deadline": "Rolling",
       "summary": "Cheaper patents and trademarks for recognised startups, with a government-paid facilitator to file for you.",
       "eligibility": "DPIIT-recognised startups.",
-      "steps": ["Pick a facilitator from IP India's list", "File your patent or trademark through them", "Claim the startup fee rate"],
+      "steps": [
+        "Pick a facilitator from IP India's list",
+        "File your patent or trademark through them",
+        "Claim the startup fee rate"
+      ],
       "applyUrl": "https://ipindia.gov.in/page-content/startups-intellectual-property-protection-sipp",
       "sourceUrl": "https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf",
       "lastVerified": "2026-12-23"
@@ -349,15 +567,28 @@
       "type": "Cloud credits",
       "level": "Private",
       "state": "All India",
-      "sectors": ["AI & Software"],
-      "stages": ["Idea", "Prototype", "Early revenue", "Growth"],
-      "who": ["Startups"],
+      "sectors": [
+        "AI & Software"
+      ],
+      "stages": [
+        "Idea",
+        "Prototype",
+        "Early revenue",
+        "Growth"
+      ],
+      "who": [
+        "Startups"
+      ],
       "amountText": "US$1,000 for self-funded (up to $5,000); DPIIT startups get $5,000 via Startup India; up to $200,000 via partners",
       "amountMax": 0,
       "deadline": "Rolling",
       "summary": "Free AWS credits to build and run your product.",
       "eligibility": "Pre-Series B, founded in the last 10 years, working company website.",
-      "steps": ["Create an AWS account", "Apply on AWS Activate (use Startup India's Org ID if DPIIT-recognised)", "Credits are added once approved"],
+      "steps": [
+        "Create an AWS account",
+        "Apply on AWS Activate (use Startup India's Org ID if DPIIT-recognised)",
+        "Credits are added once approved"
+      ],
       "applyUrl": "https://aws.amazon.com/startups/credits/",
       "sourceUrl": "https://www.startupindia.gov.in/content/sih/en/reources/resource-partners/cloud-services/aws_services.html",
       "lastVerified": "2026-12-23"
@@ -369,15 +600,27 @@
       "type": "Cloud credits",
       "level": "Private",
       "state": "All India",
-      "sectors": ["AI & Software"],
-      "stages": ["Prototype", "Early revenue", "Growth"],
-      "who": ["Startups"],
+      "sectors": [
+        "AI & Software"
+      ],
+      "stages": [
+        "Prototype",
+        "Early revenue",
+        "Growth"
+      ],
+      "who": [
+        "Startups"
+      ],
       "amountText": "US$2,000 (Start tier); up to $200,000 ($350,000 for AI) for funded startups",
       "amountMax": 0,
       "deadline": "Rolling",
       "summary": "Google Cloud credits, including for Gemini models, plus training and support.",
       "eligibility": "Start tier: tech startup with a working MVP, founded in the last 24 months. Scale tiers: verifiable pre-seed to Series A funding.",
-      "steps": ["Open the Google for Startups Cloud Program page", "Apply for the tier that fits", "Credits are added once approved"],
+      "steps": [
+        "Open the Google for Startups Cloud Program page",
+        "Apply for the tier that fits",
+        "Credits are added once approved"
+      ],
       "applyUrl": "https://cloud.google.com/startup",
       "sourceUrl": "https://cloud.google.com/startup/benefits?hl=en",
       "lastVerified": "2026-12-23"
@@ -389,15 +632,27 @@
       "type": "Cloud credits",
       "level": "Private",
       "state": "All India",
-      "sectors": ["AI & Software"],
-      "stages": ["Idea", "Prototype", "Early revenue"],
-      "who": ["Startups"],
+      "sectors": [
+        "AI & Software"
+      ],
+      "stages": [
+        "Idea",
+        "Prototype",
+        "Early revenue"
+      ],
+      "who": [
+        "Startups"
+      ],
       "amountText": "Up to US$5,000 Azure credits (about $100,000 via investor network)",
       "amountMax": 0,
       "deadline": "Rolling",
       "summary": "Self-serve Azure credits for startups new to Azure.",
       "eligibility": "Startups new to Azure. Investor-network startups get larger credits through their investor's referral.",
-      "steps": ["Sign up through the Azure portal", "Complete the startup application", "Activate credits"],
+      "steps": [
+        "Sign up through the Azure portal",
+        "Complete the startup application",
+        "Activate credits"
+      ],
       "applyUrl": "https://www.microsoft.com/en-us/startups",
       "sourceUrl": "https://learn.microsoft.com/en-us/startups/changes-microsoft-for-startups",
       "lastVerified": "2026-12-23"
