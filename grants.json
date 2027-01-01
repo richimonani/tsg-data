@@ -1,72 +1,7 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "Every entry is checked against its official source before publishing. Expired calls are removed automatically.",
   "grants": [
-    {
-      "id": "idex-open-challenge",
-      "name": "iDEX Open Challenge",
-      "provider": "Ministry of Defence (Defence Innovation Organisation)",
-      "type": "Grant",
-      "level": "Central",
-      "state": "All India",
-      "sectors": [
-        "Defence & Aerospace",
-        "Deeptech & Hardware",
-        "AI & Software"
-      ],
-      "stages": [
-        "Prototype",
-        "Early revenue"
-      ],
-      "who": [
-        "Startups",
-        "MSMEs",
-        "Individual innovators"
-      ],
-      "amountText": "Grants up to ₹1.5 crore (SPARK)",
-      "amountMax": 15000000,
-      "deadline": "2026-12-31",
-      "summary": "Propose your own technology with a defence or aerospace use. Shortlisted applicants pitch to defence stakeholders and the iDEX jury.",
-      "eligibility": "Indian startups, MSMEs and individual innovators with a technology that has a defence or aerospace application.",
-      "steps": [
-        "Register on the iDEX portal",
-        "Choose the Open Challenge",
-        "Submit your proposal before 31 Dec 2026, 11:59 PM"
-      ],
-      "applyUrl": "https://idex.gov.in/challenges",
-      "sourceUrl": "https://x.com/India_iDEX/status/2122232716565635210",
-      "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "azim-premji-social-startups",
-      "name": "Social Startups Programme, Cohort 2027",
-      "provider": "Azim Premji Foundation",
-      "type": "Fellowship + grant",
-      "level": "Private",
-      "state": "Karnataka, Uttar Pradesh, Odisha, North-East",
-      "sectors": [
-        "Social impact & NGO"
-      ],
-      "stages": [
-        "Idea"
-      ],
-      "who": [
-        "Individuals"
-      ],
-      "amountText": "8-month honorarium, then a 2-year grant (amount not published)",
-      "amountMax": 0,
-      "deadline": "2026-12-31",
-      "summary": "Support for development professionals to found and lead a new grassroots civil society organisation in Bengaluru, Eastern UP, Odisha or the North-East.",
-      "eligibility": "Under 40, graduate, 3+ years of full-time development-sector work, no registered organisation yet, willing to relocate to one of the geographies.",
-      "steps": [
-        "Check eligibility on the programme site",
-        "Fill the application form that opens after the check",
-        "Submit by 31 Dec 2026"
-      ],
-      "applyUrl": "https://social-startup-programme.azimpremjifoundation.org/eligibility",
-      "sourceUrl": "https://social-startup-programme.azimpremjifoundation.org/",
-      "lastVerified": "2026-12-23"
-    },
     {
       "id": "elevate-unnati-2026",
       "name": "ELEVATE Unnati 2026",
