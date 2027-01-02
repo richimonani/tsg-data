@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "Every entry is checked against its official source before publishing. Expired calls are removed automatically.",
   "grants": [
     {
@@ -134,7 +134,7 @@
       ],
       "applyUrl": "https://birac.nic.in/cfp.php",
       "sourceUrl": "https://birac.nic.in/cfp.php",
-      "lastVerified": "2026-12-23"
+      "lastVerified": "2027-01-02"
     },
     {
       "id": "kerala-ksum-idea-grant",
